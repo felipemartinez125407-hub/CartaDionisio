@@ -17,3 +17,8 @@ Task 5: complete (commits n/a, tests: `npm test` → 11/11 pass; build 25.621 B 
 Nota: `menu.json` se publica como archivo separado `public/menu.json`, no se duplica dentro del HTML, para cumplir el presupuesto de 40 KB.
 Task 6: complete (commits n/a, tests: `npm test` → 12/12 pass; 20 SVG únicos generados en `public/qr`)
 Task 7: partial (README creado y revisado; `npm test` → 13/13, build 25.621 B / 7.215 B gzip, 20 QR; repo publicado en GitHub `felipemartinez125407-hub/CartaDionisio`; deploy de producción listo en `https://carta-dionisio-dtehovs2q-felipe-projects5.vercel.app`, alias `https://carta-dionisio.vercel.app`; falta dominio propio, QR definitivos y prueba en celular)
+Fix posterior: formato corregido con TDD; `renderGroup()` genera `<ul class="items">` y se agregan al final de `styles.css` las reglas de centrado, alineación y precios de pizza en dos columnas.
+Fix posterior: `bootstrap()` limpia el nav con `replaceChildren()` antes de crear botones; el DOM verificado tenía 9 botones, no 18, pero el guard evita duplicados futuros.
+Fix posterior: precio confirmado por el usuario: “Alfajor de chocolate” queda solo en `3.800`; se elimina la fila `2.900` y el conteo baja a 218 ítems.
+Fix posterior: `npm test` → 16/16, build 26.392 B / 7.372 gzip; verificado a 375 y 1280 px sin viñetas, sin overflow horizontal, con 9 secciones activables y pizzas alineadas.
+Fix posterior: commit `4039a58` pusheado a `main`; producción `https://carta-dionisio.vercel.app` sirve 28 `ul.items`, un alfajor a `3.800` y ninguno a `2.900`.

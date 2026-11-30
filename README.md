@@ -24,7 +24,7 @@ npm test
 El build escribe el sitio listo para publicar en `public/`:
 
 ```text
-public/index.html   carta completa, 25,6 KB
+public/index.html   carta completa, 26,4 KB
 public/sw.js        service worker con fallback offline
 public/menu.json    copia compacta de la fuente editable
 public/_headers     cabeceras de caché
@@ -53,6 +53,14 @@ Sigue estos pasos para publicar un cambio:
 4. Ejecuta `npm test`
 
 No hace falta regenerar los QR cuando cambia el contenido. El service worker cambia de versión con cada build y reemplaza la caché antigua.
+
+## Formato de la carta
+
+Cada grupo se genera con `<ul class="items">`. Esa clase activa los estilos que quitan las viñetas, separan nombre y precio en columnas opuestas y colocan la descripción debajo. Las pizzas reservan toda la fila para los dos precios, en dos columnas alineadas.
+
+La navegación se construye desde las secciones y se limpia antes de agregar botones, así que la carta mantiene exactamente nueve botones aunque la plantilla ya contenga botones anteriores.
+
+Decisión de contenido: “Alfajor de chocolate” tiene un solo precio, `3.800`. Se quitó la fila duplicada con `2.900`.
 
 ## Generar QR
 
@@ -95,6 +103,7 @@ Comprueba el resultado antes de publicar:
 - `npm test` comprueba extracción, plantilla, mesa, navegación, caché, build, peso y QR
 - El build falla si el HTML supera 40 KB, si el gzip supera 15 KB o si aparece una URL remota
 - La navegación funciona sin JavaScript: el HTML incluye las nueve secciones y los 218 ítems
+- Verificado a 375 y 1280 px: 28 listas con `items`, sin viñetas, 9 botones únicos, 9 secciones activables, sin desbordamiento horizontal y precios de pizza alineados en dos columnas
 
 ## Problemas frecuentes
 
