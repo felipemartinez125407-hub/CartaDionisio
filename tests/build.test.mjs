@@ -17,6 +17,7 @@ test('el build incrusta todo el contenido y respeta el peso', async () => {
   assert.equal((main.match(/<li>/g) || []).length, 218);
   assert.equal((main.match(/<b>Alfajor de chocolate<\/b>/g) || []).length, 1);
   assert.match(main, /<b>Alfajor de chocolate<\/b><i>3\.800<\/i>/);
+  assert.match(main, /<b>Desayuno buffet<\/b><i>26\.000<\/i>/);
   assert.equal((main.match(/<ul class="items">/g) || []).length, 28);
   assert.doesNotMatch(main, /<ul>/);
   const menuFile = readFileSync(`${out}/menu.json`, 'utf8');

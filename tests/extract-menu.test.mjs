@@ -14,6 +14,11 @@ test('Alfajor de chocolate tiene un solo precio: 3.800', () => {
   assert.deepEqual(alfajores, [{ name: 'Alfajor de chocolate', price: '3.800' }]);
 });
 
+test('Desayuno buffet cuesta 26.000', () => {
+  const buffet = menu.pages[0].groups[0].items.find(item => item.name === 'Desayuno buffet');
+  assert.equal(buffet.price, '26.000');
+});
+
 test('conserva acentos, precios y pie originales', () => {
   const first = menu.pages[0].groups[0].items[0];
   assert.deepEqual(first, {
