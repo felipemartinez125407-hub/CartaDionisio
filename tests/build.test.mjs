@@ -19,7 +19,10 @@ test('el build incrusta todo el contenido y respeta el peso', async () => {
   assert.match(main, /<b>Alfajor de chocolate<\/b><i>3\.800<\/i>/);
   assert.equal((main.match(/<ul class="items">/g) || []).length, 28);
   assert.doesNotMatch(main, /<ul>/);
-  const source = JSON.parse(readFileSync(`${out}/menu.json`, 'utf8'));
+  const menuFile = readFileSync(`${out}/menu.json`, 'utf8');
+  assert.ok(menuFile.startsWith('{\n  "brand": {'));
+  assert.doesNotMatch(menuFile, /</);
+  const source = JSON.parse(menuFile);
   assert.equal(source.pages.length, 9);
   assert.equal(source.pages.reduce((n, p) => n + p.groups.reduce((m, g) => m + g.items.length, 0), 0), 218);
   assert.ok(r.htmlBytes < 40960, `HTML ${r.htmlBytes} bytes`);

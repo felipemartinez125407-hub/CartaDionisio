@@ -50,7 +50,7 @@ export async function build({ root = process.cwd(), out = resolve(root, 'public'
 
   const pages = menu.pages.map(renderPage).join('');
   const footer = menu.brand.footer.map(entry => `<span>${escapeHtml(entry)}</span>`).join('');
-  const data = JSON.stringify(menu).replace(/</g, '\\u003c');
+  const data = `${JSON.stringify(menu, null, 2).replace(/</g, '\\u003c')}\n`;
 
   const html = template
     .replace('<!--VERSION-->', version)

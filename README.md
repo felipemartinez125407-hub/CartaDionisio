@@ -26,7 +26,7 @@ El build escribe el sitio listo para publicar en `public/`:
 ```text
 public/index.html   carta completa, 26,4 KB
 public/sw.js        service worker con fallback offline
-public/menu.json    copia compacta de la fuente editable
+public/menu.json    copia formateada de la fuente editable
 public/_headers     cabeceras de caché
 public/qr/          QR de las 20 mesas
 ```

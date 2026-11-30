@@ -1,1 +1,1307 @@
-{"brand":{"name":"DIONISIO","subtitle":"Cafetería","footer":["12 de Abril y Belgrano · Colón","Servicio de panera $1.000"]},"pages":[{"number":1,"title":"Desayunos y café","groups":[{"title":"Desayunos y meriendas","items":[{"name":"Avocado toast","price":"9.800","description":"Tostada, pasta de palta y huevo frito"},{"name":"De campo","price":"9.500","description":"Café con leche, tostadas, queso, mermelada casera y jugo"},{"name":"Croissant con jamón y queso","price":"9.300"},{"name":"Croissant con palta, huevo y rúcula","price":"11.500"},{"name":"Desayuno buffet","price":"22.000"},{"name":"Saludable · 1 persona","price":"15.500","description":"Café con leche, frutas de estación, 1 tostada con jamón cocido y queso, yogur y granola"},{"name":"Saludable · 2 personas","price":"19.000","description":"2 infusiones, frutas de estación, 2 tostadas, jamón cocido, queso, 2 yogures y granola"},{"name":"Continental","price":"9.000","description":"Café con leche, 2 medialunas y jugo"},{"name":"Nucha · 2 personas","price":"18.300","description":"2 infusiones, porción de torta, ½ tostado, 2 medialunas y jugo"},{"name":"Brunch · 2 personas","price":"27.500","description":"Todos los días de 11:00 a 19:00. 2 infusiones (té o café), 2 medialunas, plato de frutas, roll de canela, huevo revuelto con panceta, 1 avocado y 1 sándwich gratinado de jamón y queso"}]},{"title":"Café","items":[{"name":"Café / cortado","price":"3.500"},{"name":"Lágrima","price":"3.200"},{"name":"Té con leche","price":"2.900"},{"name":"Té saborizado","price":"2.500"},{"name":"Café / cortado jarrito","price":"3.800"},{"name":"Chocolatada","price":"3.900"},{"name":"Lágrima doble","price":"4.200"},{"name":"Café doble","price":"4.500"},{"name":"Café doble con crema","price":"4.900"},{"name":"Café con leche","price":"4.300"},{"name":"Submarino","price":"4.500"},{"name":"Lágrima jarrito","price":"3.500"},{"name":"Café doble cortado","price":"4.500"},{"name":"Adicional crema","price":"1.300"},{"name":"Cambio por leche vegana","price":"1.700"},{"name":"Adicional leche en jarrito","price":"800"}]}]},{"number":2,"title":"Cafés especiales y tortas","groups":[{"title":"Cafés especiales","items":[{"name":"Capuccino","price":"4.500","description":"Expreso, crema, leche, chocolate"},{"name":"Iced coffee","price":"4.400","description":"Expreso, leche, hielo"},{"name":"Capuccino italiano","price":"5.000","description":"Expreso, crema, leche, chocolate, canela"},{"name":"Caramel","price":"5.000","description":"Expreso, dulce de leche, crema, caramelo"},{"name":"Confit","price":"5.500","description":"Expreso, leche condensada, crema, nueces"},{"name":"Irlandés","price":"6.300","description":"Expreso, crema, whisky, canela"},{"name":"Dionisio","price":"6.200","description":"Expreso, crema, Baileys, chocolate"},{"name":"Calipso","price":"6.200","description":"Expreso, crema, chocolate, Tía María"}]},{"title":"Nuestras tortas","items":[{"name":"Alemana de manzana","price":"8.700"},{"name":"Dionisio","price":"9.700"},{"name":"Chocotorta","price":"9.200"},{"name":"Cheese cake","price":"10.000"},{"name":"Delicia de chocolate","price":"9.800"},{"name":"Rogel","price":"9.400"},{"name":"Lemon pie","price":"9.600"},{"name":"Nucha","price":"9.400"},{"name":"Carrot cake","price":"9.000"},{"name":"Frida","price":"7.700"}]},{"title":"Panadería","items":[{"name":"Medialuna","price":"1.300"},{"name":"Medialuna con jamón y queso","price":"2.600"},{"name":"Scon de queso","price":"3.400"},{"name":"Alfajor de maicena","price":"3.800"},{"name":"Alfajor de chocolate","price":"3.800"},{"name":"Chipá x 7","price":"3.400"},{"name":"Muffin de banana","price":"5.900","description":"Mix de semillas y pecanas"},{"name":"Muffin de zanahoria","price":"4.600","description":"Harina integral, miel, mix de semillas"},{"name":"Cinnamon roll","price":"7.400","description":"Consulte por variedades libres de gluten."}]}]},{"number":3,"title":"Sándwiches y burgers","groups":[{"title":"Sándwiches","items":[{"name":"Miga cocido y queso","price":"9.000"},{"name":"Miga crudo y queso","price":"9.200"},{"name":"Tostado cocido y queso","price":"9.200"},{"name":"Tostado crudo y queso","price":"9.400"},{"name":"Tostado queso y tomate","price":"9.300","description":"Consulte por adicionales."}]},{"title":"Bruschettas Dionisio","items":[{"name":"Bruschetta Dionisio","price":"20.000","description":"Jamón, queso, huevo, cherrys, palta y salsa criolla"}]},{"title":"Empanadas","items":[{"name":"Caprese","price":"3.000"},{"name":"Mozzarella y jamón","price":"2.900"},{"name":"De campo de carne","price":"3.200"},{"name":"Cordero","price":"3.500"},{"name":"Boga","price":"3.700"},{"name":"Mozzarella, roquefort y pecanas","price":"3.200"}]},{"title":"Paninis y burgers","items":[{"name":"Panini tonatto","price":"16.900","description":"Mayonesa, atún, jamón, queso, huevo, tomate"},{"name":"Pan árabe serrano","price":"16.500","description":"Jamón crudo, vegetales grillados, mozzarella"},{"name":"Burger veggie","price":"15.500","description":"Medallón de lenteja, cebolla caramelizada, queso, rúcula, papas fritas"},{"name":"Burger Plaza","price":"16.000","description":"Medallón casero, lechuga, tomate, queso, jamón, huevo, papas fritas"},{"name":"Burger de luxe","price":"16.200","description":"Medallón casero, cheddar, panceta, cebolla, barbacoa, huevo, papas fritas"},{"name":"Sándwich de bondiola","price":"18.500","description":"Bondiola braseada, cebolla caramelizada, barbacoa, papas rústicas"},{"name":"Vegetariano","price":"17.000","description":"Berenjena, calabaza, cebolla, zucchini braseados, queso, papas rústicas"},{"name":"Ave César","price":"17.300","description":"Pollo, barbacoa, queso, cebolla caramelizada, rúcula, papas rústicas"},{"name":"Campestre","price":"18.000","description":"Lomo, panceta, barbacoa, cheddar, cebolla, papas rústicas"}]}]},{"number":4,"title":"Pizzas y tablas","groups":[{"title":"Pizzas","headers":["Individual / 4 porciones","Grande / 8 porciones"],"items":[{"name":"Mozzarella","prices":[{"label":"Individual / 4 porciones","price":"12.000"},{"label":"Grande / 8 porciones","price":"24.000"}]},{"name":"Napolitana","prices":[{"label":"Individual / 4 porciones","price":"11.000"},{"label":"Grande / 8 porciones","price":"22.500"}]},{"name":"Rúcula y parmesano","prices":[{"label":"Individual / 4 porciones","price":"10.500"},{"label":"Grande / 8 porciones","price":"21.000"}]},{"name":"Especial","prices":[{"label":"Individual / 4 porciones","price":"12.000"},{"label":"Grande / 8 porciones","price":"25.000"}]},{"name":"Fugazza","prices":[{"label":"Individual / 4 porciones","price":"11.000"},{"label":"Grande / 8 porciones","price":"22.000"}]},{"name":"4 quesos","prices":[{"label":"Individual / 4 porciones","price":"12.000"},{"label":"Grande / 8 porciones","price":"24.800"}]},{"name":"Mozzarella y panceta","prices":[{"label":"Individual / 4 porciones","price":"12.500"},{"label":"Grande / 8 porciones","price":"25.000"}]},{"name":"Palmitos","prices":[{"label":"Individual / 4 porciones","price":"12.300"},{"label":"Grande / 8 porciones","price":"23.500"}]},{"name":"Caprese","prices":[{"label":"Individual / 4 porciones","price":"11.600"},{"label":"Grande / 8 porciones","price":"23.800"}],"description":"Mozzarella, tomates frescos, albahaca, parmesano"},{"name":"Huerto","prices":[{"label":"Individual / 4 porciones","price":"12.800"},{"label":"Grande / 8 porciones","price":"24.500"}],"description":"Mozzarella, espinaca a la crema, juliana de vegetales, parmesano"},{"name":"Calabresa","prices":[{"label":"Individual / 4 porciones","price":"12.600"},{"label":"Grande / 8 porciones","price":"25.500"}],"description":"Mozzarella, berenjena, chorizo colorado, anchoas"},{"name":"Dionisio","prices":[{"label":"Individual / 4 porciones","price":"13.000"},{"label":"Grande / 8 porciones","price":"26.000"}],"description":"Mozzarella, queso azul, panceta, nueces"},{"name":"Positano","prices":[{"label":"Individual / 4 porciones","price":"13.500"},{"label":"Grande / 8 porciones","price":"25.800"}],"description":"Mozzarella, jamón crudo, rúcula, tomates secos, parmesano"}]},{"title":"Especialidades","items":[{"name":"Tabla de mi tierra · comen 2, pican 3","price":"32.000","description":"Jamón crudo y cocido, queso tybo, roquefort y holanda, papas fritas, aceitunas, nueces, mortadela, salame"},{"name":"Tabla estilo La Colorada · come 1, pican 2","price":"35.000","description":"Bife de chorizo, puré de calabaza, arroz especiado, provoleta, cebolla y morrón asado, papas fritas, huevo frito"},{"name":"Tabla de mar y río · comen 2, pican 3","price":"45.000","description":"Rabas, mejillones, langostinos, bastones de boga, papas fritas, 2 empanadas de boga"}]}]},{"number":5,"title":"Ensaladas y pastas","groups":[{"title":"Para picar","items":[{"name":"Papas rancheras","price":"11.000","description":"Panceta, cebolla de verdeo, cebolla caramelizada, crema de cheddar"},{"name":"Provoleta Plaza","price":"13.000","description":"Rúcula, jamón crudo, tomates secos, champignones"},{"name":"Rabas crocantes","price":"17.000"},{"name":"Provoleta clásica con orégano","price":"10.000"},{"name":"Buñuelos de espinaca","price":"10.500","description":"Con mayonesa de zanahoria"},{"name":"Bastones de berenjenas","price":"9.800","description":"Con mayonesa de zanahoria"}]},{"title":"Ensaladas","items":[{"name":"Caprese","price":"10.000","description":"Mix de hojas verdes, muzzarella, cherry, aceitunas negras, aceite de albahaca"},{"name":"De la huerta","price":"9.500","description":"Tomate, lechuga, huevo, zanahoria, cebolla"},{"name":"César","price":"12.000","description":"Lechuga romana, pechuga de pollo, crutones, parmesano en escamas, salsa César"},{"name":"De mejillones","price":"16.000","description":"Mix de hojas verdes, aceitunas negras, parmesano y mejillones en escabeche"},{"name":"De peras caramelizadas","price":"11.000","description":"Hojas verdes, peras caramelizadas, nueces y salsa de roquefort"},{"name":"Dionisio","price":"13.000","description":"Rúcula, parmesano, champignones, tomates secos, jamón crudo"}]},{"title":"Pastas caseras","items":[{"name":"Ñoquis de papa","price":"16.000","description":"Salsa fileto, bolognesa o rosa"},{"name":"Tallarines","price":"16.500","description":"Salsa fileto, bolognesa o rosa"},{"name":"Tallarines con camarones","price":"17.500","description":"Con salsa de camarones"},{"name":"Gnudis","price":"15.500","description":"Bolitas de ricota con manteca, parmesano, pimienta, nueces"},{"name":"Malfatti lombardi","price":"15.800","description":"Espinaca, ricota y parmesano con salsa rosa"},{"name":"Ravioles de rúcula y mozzarella","price":"17.000","description":"Con salsa tres quesos y nueces"},{"name":"Sorrentinos de ricota y panceta","price":"16.200","description":"Con salsa tres quesos"},{"name":"Tallarines a la vera bolognesa","price":"17.400","description":"Carne vacuna y de cerdo, panceta, cebolla, tomate"}]}]},{"number":6,"title":"Milanesas y carnes","groups":[{"title":"La verdad de la milanesa","items":[{"name":"De ternera","price":"19.300","description":"Con puré mixto o papas fritas"},{"name":"Suprema a la suiza","price":"19.000","description":"Con salsa blanca, mozzarella, gruyere y papas noisette"},{"name":"De bondiola","price":"20.000","description":"Con guarnición de batata, manzana y miel"},{"name":"Clásica napolitana","price":"19.700","description":"Salsa, jamón y mozzarella"},{"name":"Caprese","price":"20.300","description":"Salsa, mozzarella, tomates cherry, aceitunas negras y albahaca"}]},{"title":"Carnes y pollos","items":[{"name":"Pollo grillado","price":"18.300","description":"Con torre de vegetales"},{"name":"Pastora, pechuga rellena","price":"18.800","description":"Crema de verdeo sobre colchón de vegetales"},{"name":"Lomo grillado","price":"24.700"},{"name":"Lomo del bosque","price":"25.000","description":"En salsa demi-glace, con puré de papas y hongos"},{"name":"Lomo tirolesa","price":"26.000","description":"En salsa demi-glace, aceitunas, jamón y panceta con papas rústicas"},{"name":"Matambre a la pizza","price":"24.500","description":"Con puré, papas fritas o ensalada"},{"name":"Bife de chorizo","price":"26.800","description":"Con salsa criolla y papas fritas"},{"name":"Bondiolita baja temperatura","price":"24.900","description":"Con guarnición de batatas, manzanas y miel"},{"name":"Corazón de lomo","price":"27.000","description":"A las 3 pimientas, con milhojas de papas a la crema"},{"name":"Torre de vegetales","price":"8.600"}]}]},{"number":7,"title":"Pescados y postres","groups":[{"title":"Pescados","items":[{"name":"Milanesas de pacú","price":"26.000","description":"Con puré campesino"},{"name":"Pesca del día","price":"24.000","description":"Con rúcula, parmesano, tomate cherry"},{"name":"Surubí a la crema con limón","price":"22.000","description":"Con papas bote"},{"name":"Boga al roquefort","price":"23.000","description":"Con batata, manzana y miel"},{"name":"Pacú a la pizza","price":"22.800","description":"Con ensalada"},{"name":"Dorado en croûte de hongos","price":"23.500","description":"Con ensalada"}]},{"title":"Menú infantil","items":[{"name":"Milanesa con puré","price":"11.000"},{"name":"Pasta del día con salsa","price":"9.500","description":"Tallarines o ñoquis"},{"name":"Salchichas con puré","price":"9.700"},{"name":"Pollo crispy con fritas o puré","price":"10.000"}]},{"title":"Nuestros dulces","items":[{"name":"Helados artesanales","price":"8.000","description":"Con salsa a elección"},{"name":"Brownie con helado","price":"8.800"},{"name":"Ensalada de frutas","price":"8.000"},{"name":"Flan tres leches","price":"7.900","description":"Con crema y dulce de leche"},{"name":"Queso y dulce","price":"7.000"},{"name":"Tartina tibia de manzana","price":"7.500","description":"Con helado de crema"},{"name":"Tiramisú","price":"8.500"},{"name":"Volcán de chocolate","price":"9.500","description":"Con helado de crema y salsa de chocolate"},{"name":"Delicia de dulce de leche","price":"9.800","description":"Con helado"},{"name":"Copa Dionisio","price":"7.800","description":"Bizcocho, dulce de leche, brownie, crema, helado y frutos rojos"},{"name":"Bomba helada Dionisio","price":"8.900","description":"Con helado de vainilla y salsa de frutos del bosque"}]}]},{"number":8,"title":"Bebidas","groups":[{"title":"Sin alcohol","items":[{"name":"Agua con o sin gas 600 ml","price":"3.900"},{"name":"Agua saborizada 600 ml","price":"3.800"},{"name":"Exprimido cítricos 350 ml","price":"4.700","description":"Envasados"},{"name":"Gaseosas 350 ml","price":"3.600"},{"name":"Schweppes lata","price":"3.800"},{"name":"Limonada clásica 500 ml","price":"6.000"},{"name":"Limonada Dionisio 500 ml","price":"6.800","description":"Limón, lima, azúcar, menta, jengibre"},{"name":"Licuado de estación 350 ml","price":"6.800","description":"Mix frutal: frutilla, durazno, manzana, ananá"},{"name":"Licuado de pulpa 350 ml","price":"6.000","description":"Frutilla, durazno, ananá"},{"name":"Banana split 350 ml","price":"6.500","description":"Banana, dulce de leche, leche, azúcar"},{"name":"Milk shake 350 ml","price":"6.800","description":"Helado a elección, leche, azúcar, chantilly"}]},{"title":"La birra","items":[{"name":"Schneider 1 l","price":"10.500"},{"name":"Santa Fe 1 l","price":"10.500"},{"name":"Miller 1 l","price":"11.000"},{"name":"Imperial 1 l","price":"10.500"},{"name":"Heineken 1 l","price":"12.000"},{"name":"Patagonia 730 cc","price":"10.800"},{"name":"Corona 710 cc","price":"11.800"},{"name":"Corona 330 cc","price":"8.500"},{"name":"Schneider lata","price":"6.000"},{"name":"Santa Fe Pilsen lata","price":"6.000"},{"name":"Imperial lata","price":"6.800","description":"Lager, roja, IPA o stout"},{"name":"Heineken lata","price":"7.800"},{"name":"Heineken sin alcohol 330 cc","price":"4.200"}]},{"title":"Whiskies","items":[{"name":"J&B","price":"9.000"},{"name":"Ballantines","price":"9.500"},{"name":"Chivas Regal","price":"17.500"},{"name":"Jack Daniel's Honey","price":"11.500"},{"name":"Jack Daniel's","price":"11.500"},{"name":"Johnnie Walker Black","price":"20.000"},{"name":"Johnnie Walker Doble","price":"38.000"},{"name":"Johnnie Walker Red","price":"11.500"}]}]},{"number":9,"title":"Tragos y vinos","groups":[{"title":"Tragos","items":[{"name":"Daikiri Bacardí 500 ml","price":"11.200","description":"Ron, azúcar, fruta a elección"},{"name":"Daikiri nacional 500 ml","price":"6.500","description":"Ron, azúcar, fruta a elección"},{"name":"Cuba libre Bacardí 300 ml","price":"13.200"},{"name":"Cuba libre nacional 300 ml","price":"6.500"},{"name":"Caipiroska 300 ml","price":"8.500","description":"Vodka, limón, azúcar"},{"name":"Caipirinha 300 ml","price":"8.500","description":"Cachaza, lima, azúcar"},{"name":"Baileys frozen 500 ml","price":"18.700","description":"Baileys, licor de chocolate, chantilly, azúcar, chocolate"},{"name":"Gin tonic Heredero 500 ml","price":"8.900","description":"Gin, limón o frutos rojos, tónica"},{"name":"Gin tonic Bombay 500 ml","price":"18.700","description":"Gin, limón o frutos rojos, tónica"},{"name":"Margarita 250 ml","price":"10.700","description":"Triple sec, tequila, limón"},{"name":"Mojito Bacardí 500 ml","price":"8.800","description":"Ron, lima o frutos rojos, menta, soda"},{"name":"Mojito nacional 500 ml","price":"5.200","description":"Ron, lima o frutos rojos, menta, soda"},{"name":"Aperol spritz Du o Mumm 500 ml","price":"8.500","description":"Aperol, champagne, soda, naranja"},{"name":"Aperol spritz Chandon 500 ml","price":"18.200","description":"Aperol, champagne, soda, naranja"},{"name":"Campari orange 500 ml","price":"10.200"},{"name":"Trópico 500 ml","price":"7.000","description":"Vodka, frutilla, ananá, limón, azúcar"}]},{"title":"Happy hour","items":[{"name":"Gancia con Sprite y limón","price":"7.000"},{"name":"Fernet cola","price":"10.400"},{"name":"Vermut 500 ml","price":"7.000"},{"name":"Cynar julep 500 ml","price":"9.700","description":"Cynar, pomelo"},{"name":"Aperol spritz 500 ml","price":"8.500","description":"Aperol, champagne, soda, naranja"},{"name":"Negroni 300 ml","price":"10.000","description":"Gin, Campari, Cinzano"}]},{"title":"Tintos 375 ml","items":[{"name":"Portillo Malbec","price":"16.000"},{"name":"Trumpeter Malbec","price":"19.500"}]},{"title":"Tintos 750 ml","items":[{"name":"Finca Gabriel Malbec","price":"16.800"},{"name":"Portillo Malbec","price":"17.500"},{"name":"La Poderosa Malbec","price":"20.000"},{"name":"Trumpeter Malbec","price":"23.800"},{"name":"Nicasia Red Blend","price":"24.500"},{"name":"Salentein Malbec","price":"26.800"},{"name":"Rutini Malbec","price":"35.000"},{"name":"Cordero con Piel de Lobo Malbec","price":"18.000"}]},{"title":"Blancos 750 ml","items":[{"name":"Finca Gabriel","price":"17.800","description":"Torrontés dulce natural"},{"name":"Portillo","price":"17.000","description":"Chardonnay dulce"},{"name":"Cordero con Piel de Lobo","price":"16.800","description":"Torrontés dulce natural"},{"name":"Trumpeter Chardonnay","price":"24.000"}]},{"title":"Espumantes","items":[{"name":"Du Demi Sec","price":"18.000"},{"name":"Chandon Extra Brut / Délice","price":"35.000"},{"name":"Mumm Léger Spritz lata","price":"9.000"},{"name":"Copa de vino","price":"7.500"}]}]}]}
+{
+  "brand": {
+    "name": "DIONISIO",
+    "subtitle": "Cafetería",
+    "footer": [
+      "12 de Abril y Belgrano · Colón",
+      "Servicio de panera $1.000"
+    ]
+  },
+  "pages": [
+    {
+      "number": 1,
+      "title": "Desayunos y café",
+      "groups": [
+        {
+          "title": "Desayunos y meriendas",
+          "items": [
+            {
+              "name": "Avocado toast",
+              "price": "9.800",
+              "description": "Tostada, pasta de palta y huevo frito"
+            },
+            {
+              "name": "De campo",
+              "price": "9.500",
+              "description": "Café con leche, tostadas, queso, mermelada casera y jugo"
+            },
+            {
+              "name": "Croissant con jamón y queso",
+              "price": "9.300"
+            },
+            {
+              "name": "Croissant con palta, huevo y rúcula",
+              "price": "11.500"
+            },
+            {
+              "name": "Desayuno buffet",
+              "price": "23.000"
+            },
+            {
+              "name": "Saludable · 1 persona",
+              "price": "15.500",
+              "description": "Café con leche, frutas de estación, 1 tostada con jamón cocido y queso, yogur y granola"
+            },
+            {
+              "name": "Saludable · 2 personas",
+              "price": "19.000",
+              "description": "2 infusiones, frutas de estación, 2 tostadas, jamón cocido, queso, 2 yogures y granola"
+            },
+            {
+              "name": "Continental",
+              "price": "9.000",
+              "description": "Café con leche, 2 medialunas y jugo"
+            },
+            {
+              "name": "Nucha · 2 personas",
+              "price": "18.300",
+              "description": "2 infusiones, porción de torta, ½ tostado, 2 medialunas y jugo"
+            },
+            {
+              "name": "Brunch · 2 personas",
+              "price": "27.500",
+              "description": "Todos los días de 11:00 a 19:00. 2 infusiones (té o café), 2 medialunas, plato de frutas, roll de canela, huevo revuelto con panceta, 1 avocado y 1 sándwich gratinado de jamón y queso"
+            }
+          ]
+        },
+        {
+          "title": "Café",
+          "items": [
+            {
+              "name": "Café / cortado",
+              "price": "3.500"
+            },
+            {
+              "name": "Lágrima",
+              "price": "3.200"
+            },
+            {
+              "name": "Té con leche",
+              "price": "2.900"
+            },
+            {
+              "name": "Té saborizado",
+              "price": "2.500"
+            },
+            {
+              "name": "Café / cortado jarrito",
+              "price": "3.800"
+            },
+            {
+              "name": "Chocolatada",
+              "price": "3.900"
+            },
+            {
+              "name": "Lágrima doble",
+              "price": "4.200"
+            },
+            {
+              "name": "Café doble",
+              "price": "4.500"
+            },
+            {
+              "name": "Café doble con crema",
+              "price": "4.900"
+            },
+            {
+              "name": "Café con leche",
+              "price": "4.300"
+            },
+            {
+              "name": "Submarino",
+              "price": "4.500"
+            },
+            {
+              "name": "Lágrima jarrito",
+              "price": "3.500"
+            },
+            {
+              "name": "Café doble cortado",
+              "price": "4.500"
+            },
+            {
+              "name": "Adicional crema",
+              "price": "1.300"
+            },
+            {
+              "name": "Cambio por leche vegana",
+              "price": "1.700"
+            },
+            {
+              "name": "Adicional leche en jarrito",
+              "price": "800"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Cafés especiales y tortas",
+      "groups": [
+        {
+          "title": "Cafés especiales",
+          "items": [
+            {
+              "name": "Capuccino",
+              "price": "4.500",
+              "description": "Expreso, crema, leche, chocolate"
+            },
+            {
+              "name": "Iced coffee",
+              "price": "4.400",
+              "description": "Expreso, leche, hielo"
+            },
+            {
+              "name": "Capuccino italiano",
+              "price": "5.000",
+              "description": "Expreso, crema, leche, chocolate, canela"
+            },
+            {
+              "name": "Caramel",
+              "price": "5.000",
+              "description": "Expreso, dulce de leche, crema, caramelo"
+            },
+            {
+              "name": "Confit",
+              "price": "5.500",
+              "description": "Expreso, leche condensada, crema, nueces"
+            },
+            {
+              "name": "Irlandés",
+              "price": "6.300",
+              "description": "Expreso, crema, whisky, canela"
+            },
+            {
+              "name": "Dionisio",
+              "price": "6.200",
+              "description": "Expreso, crema, Baileys, chocolate"
+            },
+            {
+              "name": "Calipso",
+              "price": "6.200",
+              "description": "Expreso, crema, chocolate, Tía María"
+            }
+          ]
+        },
+        {
+          "title": "Nuestras tortas",
+          "items": [
+            {
+              "name": "Alemana de manzana",
+              "price": "8.700"
+            },
+            {
+              "name": "Dionisio",
+              "price": "9.700"
+            },
+            {
+              "name": "Chocotorta",
+              "price": "9.200"
+            },
+            {
+              "name": "Cheese cake",
+              "price": "10.000"
+            },
+            {
+              "name": "Delicia de chocolate",
+              "price": "9.800"
+            },
+            {
+              "name": "Rogel",
+              "price": "9.400"
+            },
+            {
+              "name": "Lemon pie",
+              "price": "9.600"
+            },
+            {
+              "name": "Nucha",
+              "price": "9.400"
+            },
+            {
+              "name": "Carrot cake",
+              "price": "9.000"
+            },
+            {
+              "name": "Frida",
+              "price": "7.700"
+            }
+          ]
+        },
+        {
+          "title": "Panadería",
+          "items": [
+            {
+              "name": "Medialuna",
+              "price": "1.300"
+            },
+            {
+              "name": "Medialuna con jamón y queso",
+              "price": "2.600"
+            },
+            {
+              "name": "Scon de queso",
+              "price": "3.400"
+            },
+            {
+              "name": "Alfajor de maicena",
+              "price": "3.800"
+            },
+            {
+              "name": "Alfajor de chocolate",
+              "price": "3.800"
+            },
+            {
+              "name": "Chipá x 7",
+              "price": "3.400"
+            },
+            {
+              "name": "Muffin de banana",
+              "price": "5.900",
+              "description": "Mix de semillas y pecanas"
+            },
+            {
+              "name": "Muffin de zanahoria",
+              "price": "4.600",
+              "description": "Harina integral, miel, mix de semillas"
+            },
+            {
+              "name": "Cinnamon roll",
+              "price": "7.400",
+              "description": "Consulte por variedades libres de gluten."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Sándwiches y burgers",
+      "groups": [
+        {
+          "title": "Sándwiches",
+          "items": [
+            {
+              "name": "Miga cocido y queso",
+              "price": "9.000"
+            },
+            {
+              "name": "Miga crudo y queso",
+              "price": "9.200"
+            },
+            {
+              "name": "Tostado cocido y queso",
+              "price": "9.200"
+            },
+            {
+              "name": "Tostado crudo y queso",
+              "price": "9.400"
+            },
+            {
+              "name": "Tostado queso y tomate",
+              "price": "9.300",
+              "description": "Consulte por adicionales."
+            }
+          ]
+        },
+        {
+          "title": "Bruschettas Dionisio",
+          "items": [
+            {
+              "name": "Bruschetta Dionisio",
+              "price": "20.000",
+              "description": "Jamón, queso, huevo, cherrys, palta y salsa criolla"
+            }
+          ]
+        },
+        {
+          "title": "Empanadas",
+          "items": [
+            {
+              "name": "Caprese",
+              "price": "3.000"
+            },
+            {
+              "name": "Mozzarella y jamón",
+              "price": "2.900"
+            },
+            {
+              "name": "De campo de carne",
+              "price": "3.200"
+            },
+            {
+              "name": "Cordero",
+              "price": "3.500"
+            },
+            {
+              "name": "Boga",
+              "price": "3.700"
+            },
+            {
+              "name": "Mozzarella, roquefort y pecanas",
+              "price": "3.200"
+            }
+          ]
+        },
+        {
+          "title": "Paninis y burgers",
+          "items": [
+            {
+              "name": "Panini tonatto",
+              "price": "16.900",
+              "description": "Mayonesa, atún, jamón, queso, huevo, tomate"
+            },
+            {
+              "name": "Pan árabe serrano",
+              "price": "16.500",
+              "description": "Jamón crudo, vegetales grillados, mozzarella"
+            },
+            {
+              "name": "Burger veggie",
+              "price": "15.500",
+              "description": "Medallón de lenteja, cebolla caramelizada, queso, rúcula, papas fritas"
+            },
+            {
+              "name": "Burger Plaza",
+              "price": "16.000",
+              "description": "Medallón casero, lechuga, tomate, queso, jamón, huevo, papas fritas"
+            },
+            {
+              "name": "Burger de luxe",
+              "price": "16.200",
+              "description": "Medallón casero, cheddar, panceta, cebolla, barbacoa, huevo, papas fritas"
+            },
+            {
+              "name": "Sándwich de bondiola",
+              "price": "18.500",
+              "description": "Bondiola braseada, cebolla caramelizada, barbacoa, papas rústicas"
+            },
+            {
+              "name": "Vegetariano",
+              "price": "17.000",
+              "description": "Berenjena, calabaza, cebolla, zucchini braseados, queso, papas rústicas"
+            },
+            {
+              "name": "Ave César",
+              "price": "17.300",
+              "description": "Pollo, barbacoa, queso, cebolla caramelizada, rúcula, papas rústicas"
+            },
+            {
+              "name": "Campestre",
+              "price": "18.000",
+              "description": "Lomo, panceta, barbacoa, cheddar, cebolla, papas rústicas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Pizzas y tablas",
+      "groups": [
+        {
+          "title": "Pizzas",
+          "headers": [
+            "Individual / 4 porciones",
+            "Grande / 8 porciones"
+          ],
+          "items": [
+            {
+              "name": "Mozzarella",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "24.000"
+                }
+              ]
+            },
+            {
+              "name": "Napolitana",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "11.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "22.500"
+                }
+              ]
+            },
+            {
+              "name": "Rúcula y parmesano",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "10.500"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "21.000"
+                }
+              ]
+            },
+            {
+              "name": "Especial",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "25.000"
+                }
+              ]
+            },
+            {
+              "name": "Fugazza",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "11.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "22.000"
+                }
+              ]
+            },
+            {
+              "name": "4 quesos",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "24.800"
+                }
+              ]
+            },
+            {
+              "name": "Mozzarella y panceta",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.500"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "25.000"
+                }
+              ]
+            },
+            {
+              "name": "Palmitos",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.300"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "23.500"
+                }
+              ]
+            },
+            {
+              "name": "Caprese",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "11.600"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "23.800"
+                }
+              ],
+              "description": "Mozzarella, tomates frescos, albahaca, parmesano"
+            },
+            {
+              "name": "Huerto",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.800"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "24.500"
+                }
+              ],
+              "description": "Mozzarella, espinaca a la crema, juliana de vegetales, parmesano"
+            },
+            {
+              "name": "Calabresa",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "12.600"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "25.500"
+                }
+              ],
+              "description": "Mozzarella, berenjena, chorizo colorado, anchoas"
+            },
+            {
+              "name": "Dionisio",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "13.000"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "26.000"
+                }
+              ],
+              "description": "Mozzarella, queso azul, panceta, nueces"
+            },
+            {
+              "name": "Positano",
+              "prices": [
+                {
+                  "label": "Individual / 4 porciones",
+                  "price": "13.500"
+                },
+                {
+                  "label": "Grande / 8 porciones",
+                  "price": "25.800"
+                }
+              ],
+              "description": "Mozzarella, jamón crudo, rúcula, tomates secos, parmesano"
+            }
+          ]
+        },
+        {
+          "title": "Especialidades",
+          "items": [
+            {
+              "name": "Tabla de mi tierra · comen 2, pican 3",
+              "price": "32.000",
+              "description": "Jamón crudo y cocido, queso tybo, roquefort y holanda, papas fritas, aceitunas, nueces, mortadela, salame"
+            },
+            {
+              "name": "Tabla estilo La Colorada · come 1, pican 2",
+              "price": "35.000",
+              "description": "Bife de chorizo, puré de calabaza, arroz especiado, provoleta, cebolla y morrón asado, papas fritas, huevo frito"
+            },
+            {
+              "name": "Tabla de mar y río · comen 2, pican 3",
+              "price": "45.000",
+              "description": "Rabas, mejillones, langostinos, bastones de boga, papas fritas, 2 empanadas de boga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Ensaladas y pastas",
+      "groups": [
+        {
+          "title": "Para picar",
+          "items": [
+            {
+              "name": "Papas rancheras",
+              "price": "11.000",
+              "description": "Panceta, cebolla de verdeo, cebolla caramelizada, crema de cheddar"
+            },
+            {
+              "name": "Provoleta Plaza",
+              "price": "13.000",
+              "description": "Rúcula, jamón crudo, tomates secos, champignones"
+            },
+            {
+              "name": "Rabas crocantes",
+              "price": "17.000"
+            },
+            {
+              "name": "Provoleta clásica con orégano",
+              "price": "10.000"
+            },
+            {
+              "name": "Buñuelos de espinaca",
+              "price": "10.500",
+              "description": "Con mayonesa de zanahoria"
+            },
+            {
+              "name": "Bastones de berenjenas",
+              "price": "9.800",
+              "description": "Con mayonesa de zanahoria"
+            }
+          ]
+        },
+        {
+          "title": "Ensaladas",
+          "items": [
+            {
+              "name": "Caprese",
+              "price": "10.000",
+              "description": "Mix de hojas verdes, muzzarella, cherry, aceitunas negras, aceite de albahaca"
+            },
+            {
+              "name": "De la huerta",
+              "price": "9.500",
+              "description": "Tomate, lechuga, huevo, zanahoria, cebolla"
+            },
+            {
+              "name": "César",
+              "price": "12.000",
+              "description": "Lechuga romana, pechuga de pollo, crutones, parmesano en escamas, salsa César"
+            },
+            {
+              "name": "De mejillones",
+              "price": "16.000",
+              "description": "Mix de hojas verdes, aceitunas negras, parmesano y mejillones en escabeche"
+            },
+            {
+              "name": "De peras caramelizadas",
+              "price": "11.000",
+              "description": "Hojas verdes, peras caramelizadas, nueces y salsa de roquefort"
+            },
+            {
+              "name": "Dionisio",
+              "price": "13.000",
+              "description": "Rúcula, parmesano, champignones, tomates secos, jamón crudo"
+            }
+          ]
+        },
+        {
+          "title": "Pastas caseras",
+          "items": [
+            {
+              "name": "Ñoquis de papa",
+              "price": "16.000",
+              "description": "Salsa fileto, bolognesa o rosa"
+            },
+            {
+              "name": "Tallarines",
+              "price": "16.500",
+              "description": "Salsa fileto, bolognesa o rosa"
+            },
+            {
+              "name": "Tallarines con camarones",
+              "price": "17.500",
+              "description": "Con salsa de camarones"
+            },
+            {
+              "name": "Gnudis",
+              "price": "15.500",
+              "description": "Bolitas de ricota con manteca, parmesano, pimienta, nueces"
+            },
+            {
+              "name": "Malfatti lombardi",
+              "price": "15.800",
+              "description": "Espinaca, ricota y parmesano con salsa rosa"
+            },
+            {
+              "name": "Ravioles de rúcula y mozzarella",
+              "price": "17.000",
+              "description": "Con salsa tres quesos y nueces"
+            },
+            {
+              "name": "Sorrentinos de ricota y panceta",
+              "price": "16.200",
+              "description": "Con salsa tres quesos"
+            },
+            {
+              "name": "Tallarines a la vera bolognesa",
+              "price": "17.400",
+              "description": "Carne vacuna y de cerdo, panceta, cebolla, tomate"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Milanesas y carnes",
+      "groups": [
+        {
+          "title": "La verdad de la milanesa",
+          "items": [
+            {
+              "name": "De ternera",
+              "price": "19.300",
+              "description": "Con puré mixto o papas fritas"
+            },
+            {
+              "name": "Suprema a la suiza",
+              "price": "19.000",
+              "description": "Con salsa blanca, mozzarella, gruyere y papas noisette"
+            },
+            {
+              "name": "De bondiola",
+              "price": "20.000",
+              "description": "Con guarnición de batata, manzana y miel"
+            },
+            {
+              "name": "Clásica napolitana",
+              "price": "19.700",
+              "description": "Salsa, jamón y mozzarella"
+            },
+            {
+              "name": "Caprese",
+              "price": "20.300",
+              "description": "Salsa, mozzarella, tomates cherry, aceitunas negras y albahaca"
+            }
+          ]
+        },
+        {
+          "title": "Carnes y pollos",
+          "items": [
+            {
+              "name": "Pollo grillado",
+              "price": "18.300",
+              "description": "Con torre de vegetales"
+            },
+            {
+              "name": "Pastora, pechuga rellena",
+              "price": "18.800",
+              "description": "Crema de verdeo sobre colchón de vegetales"
+            },
+            {
+              "name": "Lomo grillado",
+              "price": "24.700"
+            },
+            {
+              "name": "Lomo del bosque",
+              "price": "25.000",
+              "description": "En salsa demi-glace, con puré de papas y hongos"
+            },
+            {
+              "name": "Lomo tirolesa",
+              "price": "26.000",
+              "description": "En salsa demi-glace, aceitunas, jamón y panceta con papas rústicas"
+            },
+            {
+              "name": "Matambre a la pizza",
+              "price": "24.500",
+              "description": "Con puré, papas fritas o ensalada"
+            },
+            {
+              "name": "Bife de chorizo",
+              "price": "26.800",
+              "description": "Con salsa criolla y papas fritas"
+            },
+            {
+              "name": "Bondiolita baja temperatura",
+              "price": "24.900",
+              "description": "Con guarnición de batatas, manzanas y miel"
+            },
+            {
+              "name": "Corazón de lomo",
+              "price": "27.000",
+              "description": "A las 3 pimientas, con milhojas de papas a la crema"
+            },
+            {
+              "name": "Torre de vegetales",
+              "price": "8.600"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Pescados y postres",
+      "groups": [
+        {
+          "title": "Pescados",
+          "items": [
+            {
+              "name": "Milanesas de pacú",
+              "price": "26.000",
+              "description": "Con puré campesino"
+            },
+            {
+              "name": "Pesca del día",
+              "price": "24.000",
+              "description": "Con rúcula, parmesano, tomate cherry"
+            },
+            {
+              "name": "Surubí a la crema con limón",
+              "price": "22.000",
+              "description": "Con papas bote"
+            },
+            {
+              "name": "Boga al roquefort",
+              "price": "23.000",
+              "description": "Con batata, manzana y miel"
+            },
+            {
+              "name": "Pacú a la pizza",
+              "price": "22.800",
+              "description": "Con ensalada"
+            },
+            {
+              "name": "Dorado en croûte de hongos",
+              "price": "23.500",
+              "description": "Con ensalada"
+            }
+          ]
+        },
+        {
+          "title": "Menú infantil",
+          "items": [
+            {
+              "name": "Milanesa con puré",
+              "price": "11.000"
+            },
+            {
+              "name": "Pasta del día con salsa",
+              "price": "9.500",
+              "description": "Tallarines o ñoquis"
+            },
+            {
+              "name": "Salchichas con puré",
+              "price": "9.700"
+            },
+            {
+              "name": "Pollo crispy con fritas o puré",
+              "price": "10.000"
+            }
+          ]
+        },
+        {
+          "title": "Nuestros dulces",
+          "items": [
+            {
+              "name": "Helados artesanales",
+              "price": "8.000",
+              "description": "Con salsa a elección"
+            },
+            {
+              "name": "Brownie con helado",
+              "price": "8.800"
+            },
+            {
+              "name": "Ensalada de frutas",
+              "price": "8.000"
+            },
+            {
+              "name": "Flan tres leches",
+              "price": "7.900",
+              "description": "Con crema y dulce de leche"
+            },
+            {
+              "name": "Queso y dulce",
+              "price": "7.000"
+            },
+            {
+              "name": "Tartina tibia de manzana",
+              "price": "7.500",
+              "description": "Con helado de crema"
+            },
+            {
+              "name": "Tiramisú",
+              "price": "8.500"
+            },
+            {
+              "name": "Volcán de chocolate",
+              "price": "9.500",
+              "description": "Con helado de crema y salsa de chocolate"
+            },
+            {
+              "name": "Delicia de dulce de leche",
+              "price": "9.800",
+              "description": "Con helado"
+            },
+            {
+              "name": "Copa Dionisio",
+              "price": "7.800",
+              "description": "Bizcocho, dulce de leche, brownie, crema, helado y frutos rojos"
+            },
+            {
+              "name": "Bomba helada Dionisio",
+              "price": "8.900",
+              "description": "Con helado de vainilla y salsa de frutos del bosque"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Bebidas",
+      "groups": [
+        {
+          "title": "Sin alcohol",
+          "items": [
+            {
+              "name": "Agua con o sin gas 600 ml",
+              "price": "3.900"
+            },
+            {
+              "name": "Agua saborizada 600 ml",
+              "price": "3.800"
+            },
+            {
+              "name": "Exprimido cítricos 350 ml",
+              "price": "4.700",
+              "description": "Envasados"
+            },
+            {
+              "name": "Gaseosas 350 ml",
+              "price": "3.600"
+            },
+            {
+              "name": "Schweppes lata",
+              "price": "3.800"
+            },
+            {
+              "name": "Limonada clásica 500 ml",
+              "price": "6.000"
+            },
+            {
+              "name": "Limonada Dionisio 500 ml",
+              "price": "6.800",
+              "description": "Limón, lima, azúcar, menta, jengibre"
+            },
+            {
+              "name": "Licuado de estación 350 ml",
+              "price": "6.800",
+              "description": "Mix frutal: frutilla, durazno, manzana, ananá"
+            },
+            {
+              "name": "Licuado de pulpa 350 ml",
+              "price": "6.000",
+              "description": "Frutilla, durazno, ananá"
+            },
+            {
+              "name": "Banana split 350 ml",
+              "price": "6.500",
+              "description": "Banana, dulce de leche, leche, azúcar"
+            },
+            {
+              "name": "Milk shake 350 ml",
+              "price": "6.800",
+              "description": "Helado a elección, leche, azúcar, chantilly"
+            }
+          ]
+        },
+        {
+          "title": "La birra",
+          "items": [
+            {
+              "name": "Schneider 1 l",
+              "price": "10.500"
+            },
+            {
+              "name": "Santa Fe 1 l",
+              "price": "10.500"
+            },
+            {
+              "name": "Miller 1 l",
+              "price": "11.000"
+            },
+            {
+              "name": "Imperial 1 l",
+              "price": "10.500"
+            },
+            {
+              "name": "Heineken 1 l",
+              "price": "12.000"
+            },
+            {
+              "name": "Patagonia 730 cc",
+              "price": "10.800"
+            },
+            {
+              "name": "Corona 710 cc",
+              "price": "11.800"
+            },
+            {
+              "name": "Corona 330 cc",
+              "price": "8.500"
+            },
+            {
+              "name": "Schneider lata",
+              "price": "6.000"
+            },
+            {
+              "name": "Santa Fe Pilsen lata",
+              "price": "6.000"
+            },
+            {
+              "name": "Imperial lata",
+              "price": "6.800",
+              "description": "Lager, roja, IPA o stout"
+            },
+            {
+              "name": "Heineken lata",
+              "price": "7.800"
+            },
+            {
+              "name": "Heineken sin alcohol 330 cc",
+              "price": "4.200"
+            }
+          ]
+        },
+        {
+          "title": "Whiskies",
+          "items": [
+            {
+              "name": "J&B",
+              "price": "9.000"
+            },
+            {
+              "name": "Ballantines",
+              "price": "9.500"
+            },
+            {
+              "name": "Chivas Regal",
+              "price": "17.500"
+            },
+            {
+              "name": "Jack Daniel's Honey",
+              "price": "11.500"
+            },
+            {
+              "name": "Jack Daniel's",
+              "price": "11.500"
+            },
+            {
+              "name": "Johnnie Walker Black",
+              "price": "20.000"
+            },
+            {
+              "name": "Johnnie Walker Doble",
+              "price": "38.000"
+            },
+            {
+              "name": "Johnnie Walker Red",
+              "price": "11.500"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Tragos y vinos",
+      "groups": [
+        {
+          "title": "Tragos",
+          "items": [
+            {
+              "name": "Daikiri Bacardí 500 ml",
+              "price": "11.200",
+              "description": "Ron, azúcar, fruta a elección"
+            },
+            {
+              "name": "Daikiri nacional 500 ml",
+              "price": "6.500",
+              "description": "Ron, azúcar, fruta a elección"
+            },
+            {
+              "name": "Cuba libre Bacardí 300 ml",
+              "price": "13.200"
+            },
+            {
+              "name": "Cuba libre nacional 300 ml",
+              "price": "6.500"
+            },
+            {
+              "name": "Caipiroska 300 ml",
+              "price": "8.500",
+              "description": "Vodka, limón, azúcar"
+            },
+            {
+              "name": "Caipirinha 300 ml",
+              "price": "8.500",
+              "description": "Cachaza, lima, azúcar"
+            },
+            {
+              "name": "Baileys frozen 500 ml",
+              "price": "18.700",
+              "description": "Baileys, licor de chocolate, chantilly, azúcar, chocolate"
+            },
+            {
+              "name": "Gin tonic Heredero 500 ml",
+              "price": "8.900",
+              "description": "Gin, limón o frutos rojos, tónica"
+            },
+            {
+              "name": "Gin tonic Bombay 500 ml",
+              "price": "18.700",
+              "description": "Gin, limón o frutos rojos, tónica"
+            },
+            {
+              "name": "Margarita 250 ml",
+              "price": "10.700",
+              "description": "Triple sec, tequila, limón"
+            },
+            {
+              "name": "Mojito Bacardí 500 ml",
+              "price": "8.800",
+              "description": "Ron, lima o frutos rojos, menta, soda"
+            },
+            {
+              "name": "Mojito nacional 500 ml",
+              "price": "5.200",
+              "description": "Ron, lima o frutos rojos, menta, soda"
+            },
+            {
+              "name": "Aperol spritz Du o Mumm 500 ml",
+              "price": "8.500",
+              "description": "Aperol, champagne, soda, naranja"
+            },
+            {
+              "name": "Aperol spritz Chandon 500 ml",
+              "price": "18.200",
+              "description": "Aperol, champagne, soda, naranja"
+            },
+            {
+              "name": "Campari orange 500 ml",
+              "price": "10.200"
+            },
+            {
+              "name": "Trópico 500 ml",
+              "price": "7.000",
+              "description": "Vodka, frutilla, ananá, limón, azúcar"
+            }
+          ]
+        },
+        {
+          "title": "Happy hour",
+          "items": [
+            {
+              "name": "Gancia con Sprite y limón",
+              "price": "7.000"
+            },
+            {
+              "name": "Fernet cola",
+              "price": "10.400"
+            },
+            {
+              "name": "Vermut 500 ml",
+              "price": "7.000"
+            },
+            {
+              "name": "Cynar julep 500 ml",
+              "price": "9.700",
+              "description": "Cynar, pomelo"
+            },
+            {
+              "name": "Aperol spritz 500 ml",
+              "price": "8.500",
+              "description": "Aperol, champagne, soda, naranja"
+            },
+            {
+              "name": "Negroni 300 ml",
+              "price": "10.000",
+              "description": "Gin, Campari, Cinzano"
+            }
+          ]
+        },
+        {
+          "title": "Tintos 375 ml",
+          "items": [
+            {
+              "name": "Portillo Malbec",
+              "price": "16.000"
+            },
+            {
+              "name": "Trumpeter Malbec",
+              "price": "19.500"
+            }
+          ]
+        },
+        {
+          "title": "Tintos 750 ml",
+          "items": [
+            {
+              "name": "Finca Gabriel Malbec",
+              "price": "16.800"
+            },
+            {
+              "name": "Portillo Malbec",
+              "price": "17.500"
+            },
+            {
+              "name": "La Poderosa Malbec",
+              "price": "20.000"
+            },
+            {
+              "name": "Trumpeter Malbec",
+              "price": "23.800"
+            },
+            {
+              "name": "Nicasia Red Blend",
+              "price": "24.500"
+            },
+            {
+              "name": "Salentein Malbec",
+              "price": "26.800"
+            },
+            {
+              "name": "Rutini Malbec",
+              "price": "35.000"
+            },
+            {
+              "name": "Cordero con Piel de Lobo Malbec",
+              "price": "18.000"
+            }
+          ]
+        },
+        {
+          "title": "Blancos 750 ml",
+          "items": [
+            {
+              "name": "Finca Gabriel",
+              "price": "17.800",
+              "description": "Torrontés dulce natural"
+            },
+            {
+              "name": "Portillo",
+              "price": "17.000",
+              "description": "Chardonnay dulce"
+            },
+            {
+              "name": "Cordero con Piel de Lobo",
+              "price": "16.800",
+              "description": "Torrontés dulce natural"
+            },
+            {
+              "name": "Trumpeter Chardonnay",
+              "price": "24.000"
+            }
+          ]
+        },
+        {
+          "title": "Espumantes",
+          "items": [
+            {
+              "name": "Du Demi Sec",
+              "price": "18.000"
+            },
+            {
+              "name": "Chandon Extra Brut / Délice",
+              "price": "35.000"
+            },
+            {
+              "name": "Mumm Léger Spritz lata",
+              "price": "9.000"
+            },
+            {
+              "name": "Copa de vino",
+              "price": "7.500"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
