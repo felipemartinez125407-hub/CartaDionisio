@@ -26,7 +26,7 @@ El build escribe el sitio listo para publicar en `public/`:
 ```text
 public/index.html   carta completa, 26,4 KB
 public/sw.js        service worker con fallback offline
-public/menu.json    copia formateada de la fuente editable
+public/menu.json    copia generada; no editar
 public/_headers     cabeceras de caché
 public/qr/          QR de las 20 mesas
 ```
@@ -47,10 +47,11 @@ Vercel ejecuta `npm run build` y publica `public/`. Después de asignar el domin
 
 Sigue estos pasos para publicar un cambio:
 
-1. Edita `src/menu.json` y conserva los acentos y los dos precios de las pizzas
-2. Ejecuta `npm run build`
-3. Publica `public/`
-4. Ejecuta `npm test`
+1. Edita solo `src/menu.json` y conserva los acentos y los dos precios de las pizzas
+2. Ejecuta `npm test && npm run build`
+3. Publica `public/` o haz commit y push en Vercel
+
+No edites `public/menu.json`: es generado. `npm run build` falla si detecta ese archivo sin un cambio en `src/menu.json`, con un mensaje que indica qué fuente editar. Los demás archivos de `public/` también son generados, pero se pueden commitear solos.
 
 No hace falta regenerar los QR cuando cambia el contenido. El service worker cambia de versión con cada build y reemplaza la caché antigua.
 

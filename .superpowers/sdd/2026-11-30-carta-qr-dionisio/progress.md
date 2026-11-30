@@ -22,3 +22,6 @@ Fix posterior: `bootstrap()` limpia el nav con `replaceChildren()` antes de crea
 Fix posterior: precio confirmado por el usuario: “Alfajor de chocolate” queda solo en `3.800`; se elimina la fila `2.900` y el conteo baja a 218 ítems.
 Fix posterior: `npm test` → 16/16, build 26.392 B / 7.372 gzip; verificado a 375 y 1280 px sin viñetas, sin overflow horizontal, con 9 secciones activables y pizzas alineadas.
 Fix posterior: commit `4039a58` pusheado a `main`; producción `https://carta-dionisio.vercel.app` sirve 28 `ul.items`, un alfajor a `3.800` y ninguno a `2.900`.
+Fix posterior: causa repetida confirmada con “Café / cortado”: se editó `public/menu.json` en vez de `src/menu.json`; Vercel ejecuta `npm run build` y regenera `public/` desde la fuente.
+Fix posterior: commit `414905a` pusheado; `src/menu.json` y `public/menu.json` quedaron en `5.500` y producción sirve `5.500`.
+Guardia: `scripts/check-generated.mjs` falla en `npm run build` si `public/menu.json` cambia sin `src/menu.json`; HTML/SW generados pueden commitearse solos; `npm test` → 22/22 y build `be74e5282e3c`.
