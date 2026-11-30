@@ -16,4 +16,4 @@ Task 4: complete (commits n/a, tests: `npm test` → 10/10 pass; network-first 1
 Task 5: complete (commits n/a, tests: `npm test` → 11/11 pass; build 25.621 B HTML / 7.215 B gzip, 9 secciones, 219 ítems, sin remotos)
 Nota: `menu.json` se publica como archivo separado `public/menu.json`, no se duplica dentro del HTML, para cumplir el presupuesto de 40 KB.
 Task 6: complete (commits n/a, tests: `npm test` → 12/12 pass; 20 SVG únicos generados en `public/qr`)
-Task 7: partial (README creado y revisado; `npm test` → 13/13, build 25.621 B / 7.215 B gzip, 20 QR; repo publicado en GitHub `felipemartinez125407-hub/CartaDionisio`, commit `1f332bd` en `main`; falta probar en celular con el dominio definitivo)
+Task 7: partial (README creado y revisado; `npm test` → 13/13, build 25.621 B / 7.215 B gzip, 20 QR; repo publicado en GitHub `felipemartinez125407-hub/CartaDionisio`; deploy de producción listo en `https://carta-dionisio-dtehovs2q-felipe-projects5.vercel.app`, alias `https://carta-dionisio.vercel.app`; falta dominio propio, QR definitivos y prueba en celular)
