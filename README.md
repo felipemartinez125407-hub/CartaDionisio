@@ -94,7 +94,7 @@ Comprueba el resultado antes de publicar:
 
 - `npm test` comprueba extracción, plantilla, mesa, navegación, caché, build, peso y QR
 - El build falla si el HTML supera 40 KB, si el gzip supera 15 KB o si aparece una URL remota
-- La navegación funciona sin JavaScript: el HTML incluye las nueve secciones y los 219 ítems
+- La navegación funciona sin JavaScript: el HTML incluye las nueve secciones y los 218 ítems
 
 ## Problemas frecuentes
 

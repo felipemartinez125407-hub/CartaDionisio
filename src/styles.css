@@ -34,3 +34,9 @@ footer span+span{margin-top:4px}
 @media (min-width:1120px){.groups{gap:48px}main>section>h2{font-size:30px}}
 @media (max-width: 480px){html{font-size:14px}.items li{gap:4px 8px}.items i{gap:8px}.items i small{font-size:9px}.brand h1{letter-spacing:.13em;padding-left:.13em}}
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+main > section > h2, .groups > section > h3 { text-align: center; text-wrap: balance; }
+.groups { align-items: start; }
+.items li > b { min-width: 0; overflow-wrap: anywhere; }
+.items li > i:has(> span) { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: 1fr 1fr; }
+.items li > i > span { align-items: flex-start; }
+.items li > i > span + span { align-items: flex-end; }

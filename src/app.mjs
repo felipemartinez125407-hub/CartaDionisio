@@ -20,7 +20,7 @@ export function activateSection(doc, id) {
   doc.getElementById(id)?.scrollIntoView?.({ block: 'start' });
 }
 
-function bootstrap(doc) {
+export function bootstrap(doc) {
   const mesa = getMesaLabel(doc.defaultView?.location?.search ?? '');
   const mesaLabel = doc.querySelector('[data-mesa]');
   if (mesaLabel) mesaLabel.textContent = mesa;
@@ -29,6 +29,7 @@ function bootstrap(doc) {
   const sections = [...doc.querySelectorAll('[data-section]')];
   if (nav && sections.length) {
     nav.hidden = false;
+    nav.replaceChildren();
     for (const section of sections) {
       const button = doc.createElement('button');
       button.type = 'button';

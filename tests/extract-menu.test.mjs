@@ -4,9 +4,14 @@ import { readFileSync } from 'node:fs';
 
 const menu = JSON.parse(readFileSync('src/menu.json', 'utf8'));
 
-test('extrae las 9 páginas y los 219 ítems sin reescribirlos', () => {
+test('extrae las 9 páginas y los 218 ítems sin reescribirlos', () => {
   assert.equal(menu.pages.length, 9);
-  assert.equal(menu.pages.flatMap(p => p.groups.flatMap(g => g.items)).length, 219);
+  assert.equal(menu.pages.flatMap(p => p.groups.flatMap(g => g.items)).length, 218);
+});
+
+test('Alfajor de chocolate tiene un solo precio: 3.800', () => {
+  const alfajores = menu.pages.flatMap(p => p.groups.flatMap(g => g.items)).filter(item => item.name === 'Alfajor de chocolate');
+  assert.deepEqual(alfajores, [{ name: 'Alfajor de chocolate', price: '3.800' }]);
 });
 
 test('conserva acentos, precios y pie originales', () => {

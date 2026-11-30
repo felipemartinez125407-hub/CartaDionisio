@@ -22,7 +22,7 @@ function renderItem(item) {
 }
 
 function renderGroup(group) {
-  return `<section><h3>${escapeHtml(group.title)}</h3><ul>${group.items.map(renderItem).join('')}</ul></section>`;
+  return `<section><h3>${escapeHtml(group.title)}</h3><ul class="items">${group.items.map(renderItem).join('')}</ul></section>`;
 }
 
 function renderPage(page) {

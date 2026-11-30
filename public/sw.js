@@ -30,7 +30,7 @@ const DionisioSW = {
 
 if (typeof module !== 'undefined' && module.exports) module.exports = DionisioSW;
 
-const VERSION = '2fecc9ee67ea';
+const VERSION = 'baf70556d710';
 
 async function cachedMenu(cache, request) {
   return (await cache.match(request)) || (await cache.match('/index.html')) || Response.error();
